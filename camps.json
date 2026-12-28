@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T09:12:43.547408+00:00",
+  "generated": "2026-12-28T10:05:41.737328+00:00",
   "count": 2151,
   "sources": [
     "Recreation.gov RIDB",
@@ -19507,7 +19507,7 @@
       "longitude": -90.93,
       "pricePerNight": 0.0,
       "horseFeePerNight": 0.0,
-      "hookups": ["Water"],
+      "hookups": ["30A", "Water"],
       "accommodations": ["Trails"],
       "maxRigLength": 0,
       "stallCount": 0,
